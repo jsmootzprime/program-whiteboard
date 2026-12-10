@@ -1,0 +1,26 @@
+{
+  "name": "program-whiteboard",
+  "version": "1.0.0",
+  "description": "Zoomable big-picture whiteboard for a surgical PA fellowship program (Excalidraw + Firebase sync)",
+  "scripts": {
+    "fonts": "node scripts/copy-fonts.mjs",
+    "dev": "vite",
+    "build": "node scripts/copy-fonts.mjs && vite build",
+    "preview": "vite preview",
+    "test": "node tests/codec.test.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
+    "firebase": "^13.5.0",
+    "lz-string": "^1.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}
